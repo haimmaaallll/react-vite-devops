@@ -1,4 +1,4 @@
-FROM node:24-alpine as build
+FROM node:24-alpine
 
 WORKDIR /app
 
@@ -10,4 +10,4 @@ COPY . .
 
 EXPOSE 5173
 
-CMD [ "npm", "run", "dev" ]
+CMD [ "npm", "run", "dev", "--", "--host" ]
